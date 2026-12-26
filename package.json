@@ -1,0 +1,13 @@
+{
+  "name": "time-sheet",
+  "version": "1.0.0",
+  "description": "Timesheet — work hours tracker with week summary and project breakdown (0-dep vanilla JS)",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/"
+  },
+  "author": "user",
+  "license": "MIT",
+  "keywords": ["timesheet", "hours", "tracking", "vanilla"]
+}
